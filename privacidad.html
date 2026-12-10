@@ -8,7 +8,7 @@
 </head>
 <body>
   <h1>Política de privacidad</h1>
-  <p class="nota">App: creiasmal · Última actualización: 10 de diciembre de 2026</p>
+  <p class="nota">App: creiasmal · Última actualización: 10 de diciembre de 2026 (lectura automática con GitHub Actions)</p>
 
   <nav>
     <a href="index.html">Inicio</a>
@@ -33,9 +33,10 @@
   <h2>4. Dónde se guardan y a dónde se envían</h2>
   <ul>
     <li><strong>En mi ordenador:</strong> el permiso de acceso (token de OAuth) y las credenciales de la app se guardan en una carpeta local de mi usuario, fuera de cualquier repositorio. Los datos descargados se guardan en archivos locales (una hoja de registro y una carpeta de informes).</li>
+    <li><strong>En GitHub Actions:</strong> para leer las métricas sin tener el ordenador encendido, una copia del permiso de acceso y de las credenciales se guarda cifrada en los «secretos» de mi repositorio privado de GitHub. GitHub Actions la usa una vez por semana para descargar los datos en modo solo lectura y la borra del equipo de ejecución al terminar. Nunca se escribe en el repositorio.</li>
     <li><strong>En GitHub:</strong> la hoja de registro y los informes de métricas se suben a un repositorio <strong>privado</strong> de mi cuenta de GitHub, como copia y para que mis herramientas los lean. El token y las credenciales nunca se suben.</li>
     <li><strong>En Gmail:</strong> la revisión periódica me envía un resumen de los resultados por correo a mi propia dirección.</li>
-    <li><strong>Análisis:</strong> los informes y revisiones los preparo con Claude Code, un asistente de IA de Anthropic que uso en mi ordenador; para hacerlo, procesa los datos descargados.</li>
+    <li><strong>Análisis:</strong> los informes y revisiones los preparo con Claude Code, un asistente de IA de Anthropic, en mi ordenador o en una tarea programada en la nube de Anthropic; para hacerlo, procesa los datos descargados. La tarea en la nube no tiene acceso a mi cuenta de Google.</li>
   </ul>
 
   <h2>5. No se comparten</h2>
@@ -48,7 +49,7 @@
   <ol>
     <li>Entra en <a href="https://myaccount.google.com/permissions">https://myaccount.google.com/permissions</a> con la cuenta de Google autorizada.</li>
     <li>Busca la app <strong>creiasmal</strong> y pulsa <strong>«Eliminar acceso»</strong>.</li>
-    <li>Además, borra el archivo del token guardado en el ordenador. Sin él y sin el permiso de Google, la app ya no puede leer nada.</li>
+    <li>Además, borra el archivo del token guardado en el ordenador y el secreto del repositorio de GitHub. Sin él y sin el permiso de Google, la app ya no puede leer nada.</li>
   </ol>
 
   <h2>8. Contacto</h2>
